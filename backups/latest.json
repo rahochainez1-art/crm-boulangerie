@@ -319,6 +319,35 @@
     }
   },
   {
+    "id": "78GiNo4B2mui7aaVVRzw",
+    "clientName": "ANNE",
+    "clientPhone": "",
+    "pickupDate": "2026-12-08T10:00:00",
+    "pickupTime": "10:00",
+    "articles": "Flan vanille ",
+    "deposit": 16,
+    "totalAmount": 16,
+    "notes": "",
+    "assignedTo": [
+      "patissiere"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-02T09:30:41.307Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1796203841,
+      "_nanoseconds": 377000000
+    },
+    "updatedAt": {
+      "_seconds": 1796203841,
+      "_nanoseconds": 377000000
+    }
+  },
+  {
     "id": "7JpPYSN6Gu5uTNw9XgPz",
     "clientName": "DUBOIS",
     "clientPhone": "0611046563",
