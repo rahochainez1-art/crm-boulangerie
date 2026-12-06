@@ -2021,6 +2021,35 @@
     }
   },
   {
+    "id": "lHdLXIsEnj1196KdRonV",
+    "clientName": "Ndjiné",
+    "clientPhone": "0779496007",
+    "pickupDate": "2026-12-06T14:30:00",
+    "pickupTime": "14:30",
+    "articles": "Tarte pomme 8 pers",
+    "deposit": 12,
+    "totalAmount": 24,
+    "notes": "",
+    "assignedTo": [
+      "patissiere"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-05T19:09:11.711Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1796497753,
+      "_nanoseconds": 673000000
+    },
+    "updatedAt": {
+      "_seconds": 1796497753,
+      "_nanoseconds": 673000000
+    }
+  },
+  {
     "id": "mmuMgQYHCiqbmafUP7sC",
     "clientName": "Norvégien ",
     "clientPhone": "",
