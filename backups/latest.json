@@ -2385,6 +2385,35 @@
     }
   },
   {
+    "id": "tQE4LYduiiKu4WvLGBXH",
+    "clientName": "Thoirey",
+    "clientPhone": "0632638070",
+    "pickupDate": "2026-12-08T11:00:00",
+    "pickupTime": "11:00",
+    "articles": "Fraisier 6 personnes ",
+    "deposit": 26,
+    "totalAmount": 0,
+    "notes": "Joyeux anniversaire Arno ",
+    "assignedTo": [
+      "patissiere"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-07T08:14:57.225Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1796631297,
+      "_nanoseconds": 454000000
+    },
+    "updatedAt": {
+      "_seconds": 1796631297,
+      "_nanoseconds": 454000000
+    }
+  },
+  {
     "id": "uHWR21PuM2SkRrV5DVCg",
     "clientName": "Marianette ",
     "clientPhone": "0621586276",
