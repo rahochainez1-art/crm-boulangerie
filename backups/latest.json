@@ -1926,6 +1926,35 @@
     }
   },
   {
+    "id": "izvn0sgt9yMfBkluNN63",
+    "clientName": "Jules",
+    "clientPhone": "0658167518",
+    "pickupDate": "2026-12-08T07:00:00",
+    "pickupTime": "07:00",
+    "articles": "15 pc\n10 cr\n5 chaussons pomme\n3 tradition\n2 brioches feuilletées\n\n\nNon réglé \n",
+    "deposit": 0,
+    "totalAmount": 0,
+    "notes": "",
+    "assignedTo": [
+      "patissiere"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-07T14:04:34.795Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1796652278,
+      "_nanoseconds": 154000000
+    },
+    "updatedAt": {
+      "_seconds": 1796652278,
+      "_nanoseconds": 154000000
+    }
+  },
+  {
     "id": "j2UzELVKe879WjUWjbRs",
     "clientName": "Mr baguette norvégienne ",
     "clientPhone": "078542351",
