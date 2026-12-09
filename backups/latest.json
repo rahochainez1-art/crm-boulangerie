@@ -1322,6 +1322,35 @@
     }
   },
   {
+    "id": "VD4ORCbsQbahuwxdNzWE",
+    "clientName": "Metnani",
+    "clientPhone": "0664925362",
+    "pickupDate": "2026-12-11T10:00:00",
+    "pickupTime": "10:00",
+    "articles": "12 vol au vent 8cm",
+    "deposit": 15,
+    "totalAmount": 15,
+    "notes": "",
+    "assignedTo": [
+      "patissiere"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-09T10:27:31.812Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1796812052,
+      "_nanoseconds": 517000000
+    },
+    "updatedAt": {
+      "_seconds": 1796812052,
+      "_nanoseconds": 517000000
+    }
+  },
+  {
     "id": "VzDleqMbR5wJini9ONHq",
     "clientName": "Jarisseau",
     "clientPhone": "",
