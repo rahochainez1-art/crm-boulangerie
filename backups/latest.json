@@ -1021,6 +1021,35 @@
     }
   },
   {
+    "id": "OVQuH3l2MQqVRerQpQht",
+    "clientName": "Mika ",
+    "clientPhone": "",
+    "pickupDate": "2026-12-18T12:00:00",
+    "pickupTime": "12:00",
+    "articles": "Trois fois plus de chocolat 6/8 personne ",
+    "deposit": 30,
+    "totalAmount": 30,
+    "notes": "Joyeux anniversaire Mika ",
+    "assignedTo": [
+      "patissiere"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-11T09:25:38.067Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1796981138,
+      "_nanoseconds": 40000000
+    },
+    "updatedAt": {
+      "_seconds": 1796981138,
+      "_nanoseconds": 40000000
+    }
+  },
+  {
     "id": "QeS6wqRpYn9cnzQ1VdV2",
     "clientName": "Sarah",
     "clientPhone": "0647356181",
@@ -1290,6 +1319,35 @@
     "updatedAt": {
       "_seconds": 1786006700,
       "_nanoseconds": 748000000
+    }
+  },
+  {
+    "id": "TdqmN1lyPcBKjplt5hR4",
+    "clientName": "Madame ",
+    "clientPhone": "",
+    "pickupDate": "2026-12-14T08:00:00",
+    "pickupTime": "08:00",
+    "articles": "5 Baguettes sans sel",
+    "deposit": 5,
+    "totalAmount": 5,
+    "notes": "",
+    "assignedTo": [
+      "boulangerie"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-11T12:49:53.252Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1796993393,
+      "_nanoseconds": 540000000
+    },
+    "updatedAt": {
+      "_seconds": 1796993393,
+      "_nanoseconds": 540000000
     }
   },
   {
@@ -2414,6 +2472,35 @@
     }
   },
   {
+    "id": "rcWQx9zUVvG6zfb5RW9D",
+    "clientName": "Mr Hernandez",
+    "clientPhone": "0766783225",
+    "pickupDate": "2026-12-14T12:00:00",
+    "pickupTime": "12:00",
+    "articles": "Fraisier 8 pers",
+    "deposit": 36,
+    "totalAmount": 36,
+    "notes": "Plaque anniversaire pour Cat ",
+    "assignedTo": [
+      "patissiere"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-11T13:13:24.552Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1796994804,
+      "_nanoseconds": 812000000
+    },
+    "updatedAt": {
+      "_seconds": 1796994804,
+      "_nanoseconds": 812000000
+    }
+  },
+  {
     "id": "sApvG9VdYXc1yQ4spst7",
     "clientName": "Lacombe",
     "clientPhone": "0667033606",
@@ -2680,6 +2767,35 @@
     "updatedAt": {
       "_seconds": 1790087213,
       "_nanoseconds": 560000000
+    }
+  },
+  {
+    "id": "w7yJXNq4xOaD9ZQTPiXs",
+    "clientName": "Monsieur",
+    "clientPhone": "0665283192",
+    "pickupDate": "2026-12-15T08:00:00",
+    "pickupTime": "08:00",
+    "articles": "2 Moelleux entier + 4 parts sans gluten",
+    "deposit": 72.8,
+    "totalAmount": 72.8,
+    "notes": "",
+    "assignedTo": [
+      "patissiere"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-11T10:34:51.312Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1796985291,
+      "_nanoseconds": 860000000
+    },
+    "updatedAt": {
+      "_seconds": 1796985291,
+      "_nanoseconds": 860000000
     }
   },
   {
