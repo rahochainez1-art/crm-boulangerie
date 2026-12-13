@@ -1116,6 +1116,35 @@
     }
   },
   {
+    "id": "QlBJYxBvxlscBT03xbTD",
+    "clientName": "Moelleux",
+    "clientPhone": "",
+    "pickupDate": "2026-12-13T10:00:00",
+    "pickupTime": "10:00",
+    "articles": "Moelleux chocolat 10 pers\nPour 13h\n",
+    "deposit": 0,
+    "totalAmount": 0,
+    "notes": "",
+    "assignedTo": [
+      "patissiere"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-13T07:41:21.138Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1797147684,
+      "_nanoseconds": 66000000
+    },
+    "updatedAt": {
+      "_seconds": 1797147684,
+      "_nanoseconds": 66000000
+    }
+  },
+  {
     "id": "RVE5NMJoNrMk0adHSHb4",
     "clientName": "Cisse",
     "clientPhone": "0650042874",
@@ -1392,20 +1421,28 @@
     "assignedTo": [
       "patissiere"
     ],
-    "status": "todo",
-    "statusHistory": [
-      {
-        "status": "todo",
-        "at": "2026-12-09T10:27:31.812Z"
-      }
-    ],
     "createdAt": {
       "_seconds": 1796812052,
       "_nanoseconds": 517000000
     },
+    "statusChangedAt": {
+      "_seconds": 1797147692,
+      "_nanoseconds": 548000000
+    },
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-09T10:27:31.812Z"
+      },
+      {
+        "status": "done",
+        "at": "2026-12-13T07:41:29.632Z"
+      }
+    ],
+    "status": "done",
     "updatedAt": {
-      "_seconds": 1796812052,
-      "_nanoseconds": 517000000
+      "_seconds": 1797147692,
+      "_nanoseconds": 548000000
     }
   },
   {
