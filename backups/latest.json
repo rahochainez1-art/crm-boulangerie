@@ -955,6 +955,35 @@
     }
   },
   {
+    "id": "KrIFDvSHUl4AdK3EU7O2",
+    "clientName": "Litissia ",
+    "clientPhone": "",
+    "pickupDate": "2026-12-16T06:30:00",
+    "pickupTime": "06:30",
+    "articles": "Tarte pomme 6 parts ",
+    "deposit": 21,
+    "totalAmount": 21,
+    "notes": "",
+    "assignedTo": [
+      "patissiere"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-15T16:02:35.097Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1797350555,
+      "_nanoseconds": 192000000
+    },
+    "updatedAt": {
+      "_seconds": 1797350555,
+      "_nanoseconds": 192000000
+    }
+  },
+  {
     "id": "LS1Q4CFxlHuJlAxBP1jW",
     "clientName": "Norvégien ",
     "clientPhone": "",
