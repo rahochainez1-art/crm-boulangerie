@@ -967,20 +967,28 @@
     "assignedTo": [
       "patissiere"
     ],
-    "status": "todo",
-    "statusHistory": [
-      {
-        "status": "todo",
-        "at": "2026-12-15T16:02:35.097Z"
-      }
-    ],
     "createdAt": {
       "_seconds": 1797350555,
       "_nanoseconds": 192000000
     },
+    "statusChangedAt": {
+      "_seconds": 1797412391,
+      "_nanoseconds": 302000000
+    },
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-15T16:02:35.097Z"
+      },
+      {
+        "status": "done",
+        "at": "2026-12-16T09:13:08.537Z"
+      }
+    ],
+    "status": "done",
     "updatedAt": {
-      "_seconds": 1797350555,
-      "_nanoseconds": 192000000
+      "_seconds": 1797412391,
+      "_nanoseconds": 302000000
     }
   },
   {
