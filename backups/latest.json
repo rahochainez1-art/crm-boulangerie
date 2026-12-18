@@ -2989,6 +2989,35 @@
     }
   },
   {
+    "id": "y9bpG38nuYoUxeJ0ZeyZ",
+    "clientName": "Farah",
+    "clientPhone": "0695103686",
+    "pickupDate": "2026-12-21T18:30:00",
+    "pickupTime": "18:30",
+    "articles": "Trois fois plus de chocolat\n4parts",
+    "deposit": 18,
+    "totalAmount": 18,
+    "notes": "Joyeux anniversaire imane",
+    "assignedTo": [
+      "patissiere"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-17T11:36:06.309Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1797507366,
+      "_nanoseconds": 429000000
+    },
+    "updatedAt": {
+      "_seconds": 1797507366,
+      "_nanoseconds": 429000000
+    }
+  },
+  {
     "id": "ynxridpIpiIcdab2Eaag",
     "clientName": "Timur ",
     "clientPhone": "",
