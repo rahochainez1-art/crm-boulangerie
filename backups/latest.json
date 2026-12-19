@@ -2232,6 +2232,35 @@
     }
   },
   {
+    "id": "kj9yFeU6FjnhdT9GXh6S",
+    "clientName": "Medour ",
+    "clientPhone": "0777990261",
+    "pickupDate": "2026-12-19T10:00:00",
+    "pickupTime": "10:00",
+    "articles": "Fraisier 6 prs ",
+    "deposit": 26,
+    "totalAmount": 26,
+    "notes": "Joyeux anniversaire mayssa ",
+    "assignedTo": [
+      "patissiere"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-18T18:15:12.120Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1797617712,
+      "_nanoseconds": 232000000
+    },
+    "updatedAt": {
+      "_seconds": 1797617712,
+      "_nanoseconds": 232000000
+    }
+  },
+  {
     "id": "l1AR2mGIu9CgAqJglqOc",
     "clientName": "Louisa ",
     "clientPhone": "0641996772",
@@ -2295,6 +2324,35 @@
     "updatedAt": {
       "_seconds": 1796497753,
       "_nanoseconds": 673000000
+    }
+  },
+  {
+    "id": "lTOFbzV4pIsuNMzUiq5g",
+    "clientName": "Charkaoui rachida ",
+    "clientPhone": "0635577147",
+    "pickupDate": "2026-12-19T15:00:00",
+    "pickupTime": "15:00",
+    "articles": "Trois chocolats 12 personnes ",
+    "deposit": 40,
+    "totalAmount": 15,
+    "notes": "Joyeux anniversaire jade ",
+    "assignedTo": [
+      "patissiere"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-18T15:34:02.835Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1797608043,
+      "_nanoseconds": 9000000
+    },
+    "updatedAt": {
+      "_seconds": 1797608043,
+      "_nanoseconds": 9000000
     }
   },
   {
@@ -2616,20 +2674,28 @@
     "assignedTo": [
       "patissiere"
     ],
-    "status": "todo",
-    "statusHistory": [
-      {
-        "status": "todo",
-        "at": "2026-12-14T11:21:39.288Z"
-      }
-    ],
     "createdAt": {
       "_seconds": 1797247301,
       "_nanoseconds": 41000000
     },
+    "statusChangedAt": {
+      "_seconds": 1797670337,
+      "_nanoseconds": 774000000
+    },
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-14T11:21:39.288Z"
+      },
+      {
+        "status": "done",
+        "at": "2026-12-19T08:52:15.051Z"
+      }
+    ],
+    "status": "done",
     "updatedAt": {
-      "_seconds": 1797247301,
-      "_nanoseconds": 41000000
+      "_seconds": 1797670337,
+      "_nanoseconds": 774000000
     }
   },
   {
