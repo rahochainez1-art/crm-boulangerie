@@ -2480,6 +2480,35 @@
     }
   },
   {
+    "id": "oaEbVXrB4A5wPdg1ksH8",
+    "clientName": "Mm",
+    "clientPhone": "0781602478",
+    "pickupDate": "2026-12-21T10:00:00",
+    "pickupTime": "10:00",
+    "articles": "Quich 6 personnes poireaux saumon \nQuich 6 personnes poulet champignons ",
+    "deposit": 40,
+    "totalAmount": 40,
+    "notes": "",
+    "assignedTo": [
+      "patissiere"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-19T16:59:13.734Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1797699553,
+      "_nanoseconds": 812000000
+    },
+    "updatedAt": {
+      "_seconds": 1797699553,
+      "_nanoseconds": 812000000
+    }
+  },
+  {
     "id": "omy6V82bdTuMCtREdi9q",
     "clientName": "Manelli",
     "clientPhone": "0148261648",
