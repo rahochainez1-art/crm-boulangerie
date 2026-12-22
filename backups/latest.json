@@ -1694,6 +1694,35 @@
     }
   },
   {
+    "id": "XkqxvYtEf0MRCssHmQ6F",
+    "clientName": "Godart",
+    "clientPhone": "0687134807",
+    "pickupDate": "2026-12-24T12:00:00",
+    "pickupTime": "12:00",
+    "articles": "2 tartelettes pistache fleur d’oranger \n1 boule noel rouge \n1 boule noel exotique ",
+    "deposit": 20.2,
+    "totalAmount": 20.2,
+    "notes": "",
+    "assignedTo": [
+      "patissiere"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-21T15:46:19.763Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1797867979,
+      "_nanoseconds": 846000000
+    },
+    "updatedAt": {
+      "_seconds": 1797867979,
+      "_nanoseconds": 846000000
+    }
+  },
+  {
     "id": "Y9neHLdO1Us2pieGoKJH",
     "clientName": "Djeskin",
     "clientPhone": "",
@@ -1778,6 +1807,36 @@
     "updatedAt": {
       "_seconds": 1791550231,
       "_nanoseconds": 533000000
+    }
+  },
+  {
+    "id": "YZ95jxnTUaP7arMQXocv",
+    "clientName": "Nadia",
+    "clientPhone": "0661349108",
+    "pickupDate": "2026-12-22T17:00:00",
+    "pickupTime": "17:00",
+    "articles": "Fraisier 4 pers\nJoyeux anniversaire aya",
+    "deposit": 20,
+    "totalAmount": 20,
+    "notes": "",
+    "assignedTo": [
+      "patissiere",
+      "boulangerie"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-21T16:58:12.919Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1797872293,
+      "_nanoseconds": 75000000
+    },
+    "updatedAt": {
+      "_seconds": 1797872293,
+      "_nanoseconds": 75000000
     }
   },
   {
@@ -2754,6 +2813,35 @@
     "updatedAt": {
       "_seconds": 1796994804,
       "_nanoseconds": 812000000
+    }
+  },
+  {
+    "id": "rkeqwxfz96ywQ5Souzph",
+    "clientName": "Mr",
+    "clientPhone": "",
+    "pickupDate": "2026-12-24T10:00:00",
+    "pickupTime": "10:00",
+    "articles": "Une brioche feuilleté ",
+    "deposit": 4,
+    "totalAmount": 4,
+    "notes": "",
+    "assignedTo": [
+      "boulangerie"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-22T08:22:17.667Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1797927737,
+      "_nanoseconds": 758000000
+    },
+    "updatedAt": {
+      "_seconds": 1797927737,
+      "_nanoseconds": 758000000
     }
   },
   {
