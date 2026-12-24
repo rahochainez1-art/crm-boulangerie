@@ -1628,6 +1628,80 @@
     }
   },
   {
+    "id": "VFITVNga9Zbc9ulTmLIq",
+    "clientName": "Darmanin ",
+    "clientPhone": "0660733404",
+    "pickupDate": "2026-12-24T16:00:00",
+    "pickupTime": "16:00",
+    "articles": "Bûche de noël fruit rouge 8 personnes ",
+    "deposit": 36,
+    "totalAmount": 36,
+    "notes": "",
+    "assignedTo": [
+      "patissiere"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-23T09:38:01.170Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1798018681,
+      "_nanoseconds": 323000000
+    },
+    "updatedAt": {
+      "_seconds": 1798018681,
+      "_nanoseconds": 323000000
+    }
+  },
+  {
+    "id": "VJaeuBTr678HHJrOYeKU",
+    "clientName": "Ayed",
+    "clientPhone": "0761549322",
+    "pickupDate": "2026-12-24T08:00:00",
+    "pickupTime": "08:00",
+    "articles": "2 Buches fruit rouge 6 personnes \n2 buches exotiques 4 personnes",
+    "deposit": 36,
+    "totalAmount": 54,
+    "notes": "",
+    "assignedTo": [
+      "patissiere"
+    ],
+    "createdAt": {
+      "_seconds": 1798020400,
+      "_nanoseconds": 678000000
+    },
+    "statusChangedAt": {
+      "_seconds": 1798099661,
+      "_nanoseconds": 223000000
+    },
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-23T10:06:40.502Z"
+      },
+      {
+        "status": "done",
+        "at": "2026-12-24T06:30:19.321Z"
+      },
+      {
+        "status": "todo",
+        "at": "2026-12-24T06:30:36.566Z"
+      },
+      {
+        "status": "done",
+        "at": "2026-12-24T08:07:38.698Z"
+      }
+    ],
+    "status": "done",
+    "updatedAt": {
+      "_seconds": 1798099661,
+      "_nanoseconds": 223000000
+    }
+  },
+  {
     "id": "VzDleqMbR5wJini9ONHq",
     "clientName": "Jarisseau",
     "clientPhone": "",
