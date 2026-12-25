@@ -559,6 +559,64 @@
     }
   },
   {
+    "id": "9uFpP3WE5PwZzDJdLBNS",
+    "clientName": "Bosede",
+    "clientPhone": "0616514412",
+    "pickupDate": "2026-12-25T07:00:00",
+    "pickupTime": "07:00",
+    "articles": "Bûche exotique 4 prs ",
+    "deposit": 18,
+    "totalAmount": 18,
+    "notes": "",
+    "assignedTo": [
+      "patissiere"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-24T12:44:39.768Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1798116279,
+      "_nanoseconds": 920000000
+    },
+    "updatedAt": {
+      "_seconds": 1798116279,
+      "_nanoseconds": 920000000
+    }
+  },
+  {
+    "id": "AMPekRUZ7cfsY0LzEKY1",
+    "clientName": "Bakatir ",
+    "clientPhone": "0627893418",
+    "pickupDate": "2026-12-31T13:00:00",
+    "pickupTime": "13:00",
+    "articles": "Rubis 8 personne + éclat noisette 8 personne ",
+    "deposit": 72,
+    "totalAmount": 72,
+    "notes": "",
+    "assignedTo": [
+      "patissiere"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-24T15:04:52.512Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1798124692,
+      "_nanoseconds": 622000000
+    },
+    "updatedAt": {
+      "_seconds": 1798124692,
+      "_nanoseconds": 622000000
+    }
+  },
+  {
     "id": "AWHzTYO238XflnjlSjcL",
     "clientName": "Mr ",
     "clientPhone": "",
