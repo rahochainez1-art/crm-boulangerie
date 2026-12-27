@@ -2539,6 +2539,35 @@
     }
   },
   {
+    "id": "kEfrEcsKcxdGoIdWdCJe",
+    "clientName": "Mm ",
+    "clientPhone": "0616514412",
+    "pickupDate": "2026-12-27T08:00:00",
+    "pickupTime": "08:00",
+    "articles": "Bûche chocolat noisette 4 personne ",
+    "deposit": 18,
+    "totalAmount": 18,
+    "notes": "",
+    "assignedTo": [
+      "patissiere"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-26T09:43:54.530Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1798278234,
+      "_nanoseconds": 554000000
+    },
+    "updatedAt": {
+      "_seconds": 1798278234,
+      "_nanoseconds": 554000000
+    }
+  },
+  {
     "id": "kj9yFeU6FjnhdT9GXh6S",
     "clientName": "Medour ",
     "clientPhone": "0777990261",
@@ -2871,6 +2900,35 @@
     "updatedAt": {
       "_seconds": 1789468228,
       "_nanoseconds": 260000000
+    }
+  },
+  {
+    "id": "p882Oz5iLPfWMfLMAigI",
+    "clientName": "Reda",
+    "clientPhone": "0649526182",
+    "pickupDate": "2026-12-27T10:00:00",
+    "pickupTime": "10:00",
+    "articles": "Entremet exotique",
+    "deposit": 18,
+    "totalAmount": 18,
+    "notes": "",
+    "assignedTo": [
+      "patissiere"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-27T09:03:56.582Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1798362237,
+      "_nanoseconds": 81000000
+    },
+    "updatedAt": {
+      "_seconds": 1798362237,
+      "_nanoseconds": 81000000
     }
   },
   {
