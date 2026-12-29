@@ -1261,6 +1261,35 @@
     }
   },
   {
+    "id": "OQVZ6EZkmhpltpFdaUHQ",
+    "clientName": "Juliette",
+    "clientPhone": "0632794587",
+    "pickupDate": "2026-12-31T15:00:00",
+    "pickupTime": "15:00",
+    "articles": "Entremet vanille exotique\nBonne annee 2027\n",
+    "deposit": 35,
+    "totalAmount": 35,
+    "notes": "",
+    "assignedTo": [
+      "patissiere"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-28T16:16:09.941Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1798474571,
+      "_nanoseconds": 676000000
+    },
+    "updatedAt": {
+      "_seconds": 1798474571,
+      "_nanoseconds": 676000000
+    }
+  },
+  {
     "id": "OVQuH3l2MQqVRerQpQht",
     "clientName": "Mika ",
     "clientPhone": "",
@@ -2452,6 +2481,36 @@
     }
   },
   {
+    "id": "hflMfKoPh3E0flPq7638",
+    "clientName": "Madame ",
+    "clientPhone": "",
+    "pickupDate": "2026-12-31T10:00:00",
+    "pickupTime": "10:00",
+    "articles": "Galette 8parts\n2 brioches feuilletés\n1 pain figue\n1 fougasse olive",
+    "deposit": 45.4,
+    "totalAmount": 45.4,
+    "notes": "",
+    "assignedTo": [
+      "patissiere",
+      "boulangerie"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-29T07:20:47.092Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1798528847,
+      "_nanoseconds": 160000000
+    },
+    "updatedAt": {
+      "_seconds": 1798528847,
+      "_nanoseconds": 160000000
+    }
+  },
+  {
     "id": "izvn0sgt9yMfBkluNN63",
     "clientName": "Jules",
     "clientPhone": "0658167518",
@@ -3053,6 +3112,35 @@
     "updatedAt": {
       "_seconds": 1786012996,
       "_nanoseconds": 937000000
+    }
+  },
+  {
+    "id": "qsl2ubDAR3vZ9Nr1zdYR",
+    "clientName": "Seeboo",
+    "clientPhone": "0613074786",
+    "pickupDate": "2026-12-31T10:00:00",
+    "pickupTime": "10:00",
+    "articles": "Bûche éclat rubis 4 personne ",
+    "deposit": 18,
+    "totalAmount": 18,
+    "notes": "",
+    "assignedTo": [
+      "patissiere"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-29T07:58:07.801Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1798531087,
+      "_nanoseconds": 954000000
+    },
+    "updatedAt": {
+      "_seconds": 1798531087,
+      "_nanoseconds": 954000000
     }
   },
   {
