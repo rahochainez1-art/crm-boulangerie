@@ -1166,6 +1166,35 @@
     }
   },
   {
+    "id": "KvPMAgvzfQtGXL2KlOeB",
+    "clientName": "Lila ",
+    "clientPhone": "0664372672",
+    "pickupDate": "2026-12-31T10:00:00",
+    "pickupTime": "10:00",
+    "articles": "Bûche fruit rouge 4 personnes ",
+    "deposit": 18,
+    "totalAmount": 18,
+    "notes": "",
+    "assignedTo": [
+      "patissiere"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-30T10:02:06.201Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1798624926,
+      "_nanoseconds": 390000000
+    },
+    "updatedAt": {
+      "_seconds": 1798624926,
+      "_nanoseconds": 390000000
+    }
+  },
+  {
     "id": "LS1Q4CFxlHuJlAxBP1jW",
     "clientName": "Norvégien ",
     "clientPhone": "",
@@ -1675,6 +1704,35 @@
     "updatedAt": {
       "_seconds": 1789815046,
       "_nanoseconds": 15000000
+    }
+  },
+  {
+    "id": "V0ccnK3gLg5zjtjF0PeD",
+    "clientName": "Hannah",
+    "clientPhone": "",
+    "pickupDate": "2027-01-02T11:00:00",
+    "pickupTime": "11:00",
+    "articles": "Casse-noisette 8 pers\nJoyeux anniversaire hannah",
+    "deposit": 34,
+    "totalAmount": 34,
+    "notes": "",
+    "assignedTo": [
+      "patissiere"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-29T12:00:27.292Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1798545627,
+      "_nanoseconds": 481000000
+    },
+    "updatedAt": {
+      "_seconds": 1798545627,
+      "_nanoseconds": 481000000
     }
   },
   {
