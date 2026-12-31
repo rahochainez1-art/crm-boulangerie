@@ -939,6 +939,35 @@
     }
   },
   {
+    "id": "HNJVEd5SNiaA6TVZsTAe",
+    "clientName": "Samira",
+    "clientPhone": "0619764272",
+    "pickupDate": "2026-12-31T13:00:00",
+    "pickupTime": "13:00",
+    "articles": "Fraisier 8 pers",
+    "deposit": 36,
+    "totalAmount": 36,
+    "notes": "Plaque « Joyeux Anniversaire Manel »",
+    "assignedTo": [
+      "patissiere"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-30T14:39:32.754Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1798641572,
+      "_nanoseconds": 959000000
+    },
+    "updatedAt": {
+      "_seconds": 1798641572,
+      "_nanoseconds": 959000000
+    }
+  },
+  {
     "id": "IGU4efhXf0zmyRLtZI5b",
     "clientName": "Nadia ",
     "clientPhone": "0661349108",
@@ -1509,6 +1538,35 @@
     }
   },
   {
+    "id": "SnJisUtdNTWUqDL5Kb7v",
+    "clientName": "Hannah",
+    "clientPhone": "",
+    "pickupDate": "2027-01-01T10:00:00",
+    "pickupTime": "10:00",
+    "articles": "3xplus chocolat 8 pers\nJA hannah",
+    "deposit": 34,
+    "totalAmount": 34,
+    "notes": "",
+    "assignedTo": [
+      "patissiere"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-30T16:05:49.563Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1798646752,
+      "_nanoseconds": 274000000
+    },
+    "updatedAt": {
+      "_seconds": 1798646752,
+      "_nanoseconds": 274000000
+    }
+  },
+  {
     "id": "T2Pbw4OcVZFGmiMCmDiM",
     "clientName": "Ben hamem ",
     "clientPhone": "0763208879",
@@ -1719,20 +1777,28 @@
     "assignedTo": [
       "patissiere"
     ],
-    "status": "todo",
-    "statusHistory": [
-      {
-        "status": "todo",
-        "at": "2026-12-29T12:00:27.292Z"
-      }
-    ],
     "createdAt": {
       "_seconds": 1798545627,
       "_nanoseconds": 481000000
     },
+    "statusChangedAt": {
+      "_seconds": 1798646713,
+      "_nanoseconds": 70000000
+    },
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-29T12:00:27.292Z"
+      },
+      {
+        "status": "done",
+        "at": "2026-12-30T16:05:10.279Z"
+      }
+    ],
+    "status": "done",
     "updatedAt": {
-      "_seconds": 1798545627,
-      "_nanoseconds": 481000000
+      "_seconds": 1798646713,
+      "_nanoseconds": 70000000
     }
   },
   {
@@ -2627,6 +2693,35 @@
     }
   },
   {
+    "id": "jcpKIxs25gSN9ZfCZyyp",
+    "clientName": "Mr",
+    "clientPhone": "",
+    "pickupDate": "2026-12-31T19:00:00",
+    "pickupTime": "19:00",
+    "articles": "Bûche fruit rouge 4 personne ",
+    "deposit": 18,
+    "totalAmount": 18,
+    "notes": "",
+    "assignedTo": [
+      "patissiere"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-31T09:18:26.070Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1798708706,
+      "_nanoseconds": 20000000
+    },
+    "updatedAt": {
+      "_seconds": 1798708706,
+      "_nanoseconds": 20000000
+    }
+  },
+  {
     "id": "jwGOIDOceIM7RaF8WJJ7",
     "notes": "Joyeux anniversaire janna ❤️",
     "assignedTo": [
@@ -2893,6 +2988,35 @@
     "updatedAt": {
       "_seconds": 1792668681,
       "_nanoseconds": 840000000
+    }
+  },
+  {
+    "id": "noaHDeAmCsUi7yeStZwJ",
+    "clientName": "CAMILLE",
+    "clientPhone": "0659644027",
+    "pickupDate": "2027-01-02T18:00:00",
+    "pickupTime": "18:00",
+    "articles": "Tarte citron 6 pers\nJoyeux anniversaire Komkom",
+    "deposit": 22,
+    "totalAmount": 22,
+    "notes": "",
+    "assignedTo": [
+      "patissiere"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-31T09:07:47.016Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1798708067,
+      "_nanoseconds": 775000000
+    },
+    "updatedAt": {
+      "_seconds": 1798708067,
+      "_nanoseconds": 775000000
     }
   },
   {
@@ -3650,6 +3774,35 @@
     "updatedAt": {
       "_seconds": 1789889445,
       "_nanoseconds": 692000000
+    }
+  },
+  {
+    "id": "y4TngOrr4tk4P4ga2NgY",
+    "clientName": "Madame",
+    "clientPhone": "",
+    "pickupDate": "2026-12-31T16:00:00",
+    "pickupTime": "16:00",
+    "articles": "Bûche fruit rouge 8personnes",
+    "deposit": 36,
+    "totalAmount": 36,
+    "notes": "",
+    "assignedTo": [
+      "patissiere"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-31T09:28:38.069Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1798709318,
+      "_nanoseconds": 42000000
+    },
+    "updatedAt": {
+      "_seconds": 1798709318,
+      "_nanoseconds": 42000000
     }
   },
   {
