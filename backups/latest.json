@@ -1319,6 +1319,35 @@
     }
   },
   {
+    "id": "N7NqLlgy24xYtEZNmWjF",
+    "clientName": "Lazare amina",
+    "clientPhone": "0609422410",
+    "pickupDate": "2027-01-02T10:00:00",
+    "pickupTime": "10:00",
+    "articles": "15 mini roule pistache\n15 mini roule noisette\n15 croissant salés\n15 mini tartines italienne\n15 mini burger\n",
+    "deposit": 0,
+    "totalAmount": 110,
+    "notes": "",
+    "assignedTo": [
+      "patissiere"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2026-12-31T23:10:29.154Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1798758631,
+      "_nanoseconds": 850000000
+    },
+    "updatedAt": {
+      "_seconds": 1798758631,
+      "_nanoseconds": 850000000
+    }
+  },
+  {
     "id": "OQVZ6EZkmhpltpFdaUHQ",
     "clientName": "Juliette",
     "clientPhone": "0632794587",
