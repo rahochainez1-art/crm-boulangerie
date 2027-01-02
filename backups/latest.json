@@ -261,6 +261,35 @@
     }
   },
   {
+    "id": "4xYpRZq7WPqMpGJ4pT6D",
+    "clientName": "Mr ",
+    "clientPhone": "0762171241",
+    "pickupDate": "2027-01-03T10:00:00",
+    "pickupTime": "10:00",
+    "articles": "Deux galettes 8 personnes ",
+    "deposit": 60.8,
+    "totalAmount": 60.8,
+    "notes": "",
+    "assignedTo": [
+      "patissiere"
+    ],
+    "status": "todo",
+    "statusHistory": [
+      {
+        "status": "todo",
+        "at": "2027-01-01T12:27:28.456Z"
+      }
+    ],
+    "createdAt": {
+      "_seconds": 1798806448,
+      "_nanoseconds": 606000000
+    },
+    "updatedAt": {
+      "_seconds": 1798806448,
+      "_nanoseconds": 606000000
+    }
+  },
+  {
     "id": "51d7blBTaXtg4Jd7jtRD",
     "clientName": "Zidoune",
     "clientPhone": "0749144014",
